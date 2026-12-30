@@ -1,0 +1,117 @@
+/* Design tokens — Tommy Li Portfolio (Dark default + Light theme) */
+
+:root {
+  color-scheme: dark;
+
+  /* Core surfaces */
+  --bg: #0b0d14;
+  --bg-subtle: #0f121b;
+  --surface: #131722;
+  --surface-elevated: #1a2030;
+  --surface-hover: #1f2638;
+  --grid-line: rgba(148, 163, 184, 0.055);
+  --nav-bg: rgba(11, 13, 20, 0.84);
+
+  /* Borders */
+  --border: #252c3f;
+  --border-strong: #33405c;
+
+  /* Typography colors (verified AA contrast on #0b0d14 / #131722) */
+  --text: #f8fafc;
+  --text-secondary: #b0bccf;
+  --text-muted: #8492a8;
+
+  /* Accent */
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.14);
+  --accent-border: rgba(59, 130, 246, 0.38);
+  --on-accent: #ffffff;
+
+  /* Status badges */
+  --private-bg: rgba(245, 158, 11, 0.12);
+  --private-border: rgba(245, 158, 11, 0.34);
+  --private-text: #fcd34d;
+
+  --public-bg: rgba(16, 185, 129, 0.12);
+  --public-border: rgba(16, 185, 129, 0.34);
+  --public-text: #6ee7b7;
+
+  --course-bg: rgba(148, 163, 184, 0.12);
+  --course-border: rgba(148, 163, 184, 0.3);
+  --course-text: #cbd5e1;
+
+  /* Architecture SVG tokens */
+  --arch-bg: #0f131f;
+  --arch-node: #171d2c;
+  --arch-node-alt: #131a2a;
+  --arch-stroke: #2e3852;
+  --arch-line: #4d6285;
+  --arch-accent-fill: rgba(59, 130, 246, 0.16);
+  --arch-accent-stroke: #60a5fa;
+
+  /* Shadows */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03), 0 12px 32px rgba(0, 0, 0, 0.34);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+
+  /* Typography */
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Layout & radii */
+  --container-max: 1120px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --header-h: 64px;
+  --transition: 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f6f8fb;
+  --bg-subtle: #edf1f7;
+  --surface: #ffffff;
+  --surface-elevated: #f1f5f9;
+  --surface-hover: #e9eff7;
+  --grid-line: rgba(15, 23, 42, 0.05);
+  --nav-bg: rgba(246, 248, 251, 0.88);
+
+  --border: #d8e0ec;
+  --border-strong: #b9c6d8;
+
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #52627a;
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: rgba(37, 99, 235, 0.09);
+  --accent-border: rgba(37, 99, 235, 0.3);
+  --on-accent: #ffffff;
+
+  --private-bg: rgba(217, 119, 6, 0.09);
+  --private-border: rgba(217, 119, 6, 0.35);
+  --private-text: #92400e;
+
+  --public-bg: rgba(5, 150, 105, 0.09);
+  --public-border: rgba(5, 150, 105, 0.35);
+  --public-text: #065f46;
+
+  --course-bg: rgba(71, 85, 105, 0.08);
+  --course-border: rgba(71, 85, 105, 0.28);
+  --course-text: #334155;
+
+  --arch-bg: #f4f7fb;
+  --arch-node: #ffffff;
+  --arch-node-alt: #ebf1f8;
+  --arch-stroke: #c4d0e0;
+  --arch-line: #7a8da8;
+  --arch-accent-fill: rgba(37, 99, 235, 0.1);
+  --arch-accent-stroke: #2563eb;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px rgba(15, 23, 42, 0.06);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.2);
+}

@@ -1,0 +1,204 @@
+/* Clean printable PDF resume styles */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm;
+  }
+
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --bg: #ffffff;
+    --bg-subtle: #f8fafc;
+    --surface: #ffffff;
+    --surface-elevated: #f1f5f9;
+    --border: #cbd5e1;
+    --border-strong: #94a3b8;
+    --text: #0f172a;
+    --text-secondary: #1e293b;
+    --text-muted: #475569;
+    --accent: #1d4ed8;
+    --accent-soft: #eff6ff;
+    --accent-border: #bfdbfe;
+    --private-bg: #fffbeb;
+    --private-border: #fcd34d;
+    --private-text: #92400e;
+    --shadow-card: none;
+    --shadow-modal: none;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+    font-size: 9.5pt;
+    line-height: 1.45;
+  }
+
+  .site-header,
+  .mobile-nav,
+  .hero-actions,
+  .project-actions,
+  .contact-actions,
+  .modal-backdrop,
+  .lightbox-backdrop,
+  .toast,
+  .skip-link,
+  .media-caption,
+  .project-media {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .hero {
+    padding: 0 0 12px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.6fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .status-pill {
+    margin-bottom: 6px;
+    padding: 2px 8px;
+  }
+
+  .hero-title {
+    font-size: 20pt;
+  }
+
+  .hero-role {
+    font-size: 11pt;
+    margin-top: 4px;
+    color: #1d4ed8 !important;
+  }
+
+  .hero-tagline,
+  .hero-summary {
+    font-size: 9pt;
+    margin-top: 5px;
+  }
+
+  .hero-meta {
+    margin-top: 8px;
+    font-size: 8pt;
+  }
+
+  .hero-panel {
+    gap: 6px;
+  }
+
+  .focus-card {
+    padding: 7px 10px;
+    border-radius: 6px;
+  }
+
+  .focus-title {
+    font-size: 8.5pt;
+  }
+
+  .focus-detail {
+    font-size: 7pt;
+  }
+
+  .section {
+    padding: 12px 0;
+    border-top: 1px solid #cbd5e1;
+  }
+
+  .section-header {
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-size: 12.5pt;
+  }
+
+  .section-subtitle {
+    display: none;
+  }
+
+  .featured-list {
+    gap: 10px;
+  }
+
+  .project-card {
+    display: block;
+    border-radius: 6px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .project-body {
+    padding: 11px 14px;
+    gap: 7px;
+  }
+
+  .project-title {
+    font-size: 11pt;
+  }
+
+  .project-summary {
+    font-size: 8.6pt;
+  }
+
+  .metrics-row {
+    gap: 6px;
+  }
+
+  .metric-box {
+    padding: 5px 8px;
+  }
+
+  .metric-value {
+    font-size: 9pt;
+  }
+
+  .tag {
+    font-size: 6.8pt;
+    padding: 2px 5px;
+  }
+
+  .project-verify-print {
+    display: block !important;
+    font-family: var(--font-mono);
+    font-size: 7.2pt;
+    color: #334155;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 5px;
+  }
+
+  .archive-grid,
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .archive-card,
+  .skill-card,
+  .edu-card,
+  .contact-box {
+    padding: 10px 12px;
+    border-radius: 6px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .site-footer {
+    padding: 10px 0 0;
+    font-size: 7.5pt;
+  }
+
+  a[href^="http"]::after,
+  a[href^="mailto:"]::after {
+    content: "";
+  }
+}

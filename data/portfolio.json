@@ -1,0 +1,374 @@
+{
+  "site": {
+    "url": "https://zhilinl533-hue.github.io",
+    "defaultLang": "zh",
+    "defaultTheme": "light",
+    "title": {
+      "zh": "李治霖 · Tommy | 个人履历与作品集",
+      "en": "Tommy (Zhilin Li) | Portfolio & Resume"
+    },
+    "description": {
+      "zh": "李治霖（Tommy），天津理工大学计算机科学与技术本科（2027 届），关注后端架构、全栈工程与 AI 应用落地。",
+      "en": "Tommy (Zhilin Li), Computer Science undergraduate at Tianjin University of Technology (Class of 2027), focused on backend architecture, full-stack engineering, and applied AI."
+    },
+    "updatedAt": "2026-12"
+  },
+  "profile": {
+    "name": {
+      "zh": "李治霖",
+      "en": "Zhilin Li"
+    },
+    "englishName": "Tommy",
+    "displayName": {
+      "zh": "李治霖 · Tommy",
+      "en": "Tommy · Zhilin Li"
+    },
+    "role": {
+      "zh": "计算机专业本科学生",
+      "en": "Computer Science Undergraduate"
+    },
+    "tagline": {
+      "zh": "关注后端架构、全栈工程与 AI 应用落地",
+      "en": "Focused on backend architecture, full-stack engineering, and applied AI."
+    },
+    "summary": {
+      "zh": "围绕真实业务闭环推进工程实践，覆盖 Java 三端物业后台、Python + XGBoost 全栈估价平台、Vue 3 可视化原型与 C++20 控制台工具；注重权限边界、可测试性与文档完整性。",
+      "en": "Building end-to-end software across Java multi-portal backends, Python + XGBoost full-stack ML platforms, Vue 3 prototypes, and C++20 CLI tools—with focus on access control, testability, and clean documentation."
+    },
+    "location": {
+      "zh": "中国 · 天津",
+      "en": "Tianjin, China"
+    },
+    "graduation": {
+      "zh": "2027 届本科",
+      "en": "Class of 2027"
+    },
+    "email": "18526839309@163.com",
+    "github": "https://github.com/zhilinl533-hue",
+    "githubHandle": "zhilinl533-hue",
+    "focusAreas": [
+      {
+        "code": "01",
+        "title": { "zh": "后端与系统架构", "en": "Backend Architecture" },
+        "detail": { "zh": "Spring Boot · RBAC 权限 · 会话隔离", "en": "Spring Boot · Real-time RBAC · Session Isolation" }
+      },
+      {
+        "code": "02",
+        "title": { "zh": "全栈工程与 ML", "en": "Full-Stack & ML" },
+        "detail": { "zh": "Flask · XGBoost · SQLite WAL", "en": "Flask · XGBoost · SQLite WAL" }
+      },
+      {
+        "code": "03",
+        "title": { "zh": "前端交互与建模", "en": "Frontend & Modeling" },
+        "detail": { "zh": "Vue 3 · ECharts · UML 四层架构", "en": "Vue 3 · ECharts · UML Layered Design" }
+      }
+    ]
+  },
+  "education": [
+    {
+      "school": {
+        "zh": "天津理工大学",
+        "en": "Tianjin University of Technology"
+      },
+      "major": {
+        "zh": "计算机科学与技术",
+        "en": "Computer Science and Technology"
+      },
+      "degree": {
+        "zh": "本科",
+        "en": "B.Eng."
+      },
+      "cohort": {
+        "zh": "2027 届",
+        "en": "Class of 2027"
+      },
+      "location": {
+        "zh": "天津",
+        "en": "Tianjin, China"
+      },
+      "notes": {
+        "zh": "主攻软件工程、后端架构与人工智能应用方向的课程实践与独立项目开发。",
+        "en": "Coursework and project practice centered on software engineering, backend architecture, and applied AI."
+      }
+    }
+  ],
+  "featuredProjects": [
+    {
+      "id": "estate-management",
+      "index": "01",
+      "title": {
+        "zh": "智慧小区物业管理系统",
+        "en": "Smart Community Property Management System"
+      },
+      "subtitle": {
+        "zh": "三端会话隔离 · DeepSeek AI 助手 · 支付宝沙箱 · 车牌 OCR",
+        "en": "Three-Portal Isolation · DeepSeek AI · Alipay Sandbox · Plate OCR"
+      },
+      "category": {
+        "zh": "Java 后端 / 三端系统",
+        "en": "Java Backend / Multi-Portal"
+      },
+      "visualType": "gallery",
+      "showArchitecture": true,
+      "coverImage": "assets/estate-management/01-admin-dashboard.png",
+      "coverAlt": {
+        "zh": "智慧小区物业管理系统管理后台控制台截图",
+        "en": "Smart Community Property Management admin dashboard screenshot"
+      },
+      "summary": {
+        "zh": "基于 Spring Boot + MyBatis + MySQL 的住宅小区物业管理平台，隔离管理后台、业主门户与物业员工端三套会话，集成实时 RBAC、DeepSeek 业务联动助手、支付宝沙箱缴费（ZXing 二维码）与智能停车 OCR。",
+        "en": "A Spring Boot + MyBatis + MySQL property management platform with isolated Admin, Owner, and Staff portals, real-time DB-backed RBAC, DeepSeek action-linked AI assistant, Alipay sandbox payment (ZXing SVG QR), and parking plate OCR."
+      },
+      "background": {
+        "zh": "针对传统物业系统单角色耦合、缺乏线上缴费与工单闭环的问题，在早期开源基础框架上重构并扩展为三端协同系统，完成敏感配置环境变量化、冗余产物清理与自动化测试补全。",
+        "en": "Refactored and expanded from an early open-source starter into a three-portal system with env-based secret configuration, clean repository hygiene, and unit/benchmark test coverage."
+      },
+      "metrics": [
+        { "value": "154", "label": { "zh": "Java 源码文件", "en": "Java Files" } },
+        { "value": "3", "label": { "zh": "独立隔离端", "en": "Isolated Portals" } },
+        { "value": "30 / 30", "label": { "zh": "JUnit 测试通过", "en": "JUnit Tests Passed" } }
+      ],
+      "highlights": [
+        {
+          "zh": "三端会话与数据隔离：管理后台实时查库模块级 RBAC + BCrypt；业主端强制按 home_id 过滤防越权；员工端独立工单流转。",
+          "en": "Strict three-portal isolation: real-time DB-backed module RBAC with BCrypt for admins, home_id scoping for owners, and separate work-order sessions for staff."
+        },
+        {
+          "zh": "DeepSeek AI 助手：基于白名单 [[ACTION:{...}]] 协议输出结构化指令，安全联动跳转报修、投诉、车位、活动等业务页。",
+          "en": "DeepSeek AI assistant using a whitelisted [[ACTION:{...}]] protocol to trigger safe navigation to repair, complaint, parking, and event pages."
+        },
+        {
+          "zh": "支付宝沙箱 + ZXing：支持物业/停车费预下单、零外网依赖生成 SVG 二维码、主动查单与验签回调；未配置密钥时安全降级。",
+          "en": "Alipay sandbox integration with ZXing SVG QR generation (zero external dependency), trade query, and signature verification—gracefully disabled without keys."
+        },
+        {
+          "zh": "智能停车与测试套件：覆盖固定/临停/新能源计费与车牌 OCR；14 个测试类共 30 个用例实测全部通过，含 600 户批量计费性能基准（BillingPerformanceBenchmarkTest）。",
+          "en": "Smart parking billing (fixed/temp/EV) with plate OCR, backed by 14 test classes (30 passing tests) including a 600-household billing benchmark."
+        }
+      ],
+      "techStack": ["Java 8+", "Spring Boot 2.1", "MyBatis", "MySQL 8.0", "BCrypt", "DeepSeek API", "Alipay SDK", "ZXing", "LayUI", "ECharts"],
+      "repoUrl": "https://github.com/zhilinl533-hue/estate-management",
+      "repoVisibility": "private",
+      "verificationNote": {
+        "zh": "JDK 17 + Maven 3.10.0 实测 mvn test：30 run / 0 fail / 0 error / 0 skip（BUILD SUCCESS）",
+        "en": "Verified via JDK 17 + Maven 3.10.0 mvn test: 30 run / 0 fail / 0 error / 0 skip (BUILD SUCCESS)"
+      },
+      "gallery": [
+        {
+          "src": "assets/estate-management/01-admin-dashboard.png",
+          "caption": {
+            "zh": "管理后台控制台（统计指标、待办与 AI 运营简报）",
+            "en": "Admin Dashboard (metrics, pending tasks, and AI summary)"
+          },
+          "type": "screenshot"
+        },
+        {
+          "src": "assets/estate-management/02-owner-portal.jpg",
+          "caption": {
+            "zh": "业主服务中心门户（社区论坛、缴费通知与每日动态）",
+            "en": "Owner Portal (community forum, billing notices, and daily updates)"
+          },
+          "type": "screenshot"
+        }
+      ]
+    },
+    {
+      "id": "used-car-valuation-platform",
+      "index": "02",
+      "title": {
+        "zh": "智车易卖 — 二手车智能估价与交易平台",
+        "en": "Used Car Valuation & Trading Platform"
+      },
+      "subtitle": {
+        "zh": "XGBoost 实时估价 · 车源检索 · 站内聊天 · 预约看车",
+        "en": "XGBoost Pricing · Listings · In-App Chat · Appointments"
+      },
+      "category": {
+        "zh": "Python 全栈 / 机器学习",
+        "en": "Python Full-Stack / ML"
+      },
+      "visualType": "gallery",
+      "coverImage": "assets/zhicheyimai/01-homepage.png",
+      "coverAlt": {
+        "zh": "智车易卖平台首页截图",
+        "en": "Used Car Valuation Platform homepage screenshot"
+      },
+      "summary": {
+        "zh": "基于 Flask + SQLite + XGBoost 的全栈二手车交易平台，将 11 维车辆特征机器学习预测管道接入真实业务闭环，覆盖智能估价、车源发布审核、收藏、站内聊天、看车预约与管理后台。",
+        "en": "A full-stack Flask + SQLite + XGBoost platform connecting an 11-feature ML pricing pipeline with vehicle listings, review workflows, favorites, in-app messaging, viewing appointments, and an admin console."
+      },
+      "background": {
+        "zh": "合并修复了旧版 sklearn 序列化不兼容问题，使用 OneHotEncoder(sparse_output=False) 重训并验证模型；将密钥与管理员初始化全部改造为环境变量读取，移除硬编码弱口令。",
+        "en": "Resolved legacy scikit-learn serialization incompatibility via OneHotEncoder(sparse_output=False) retraining, and migrated secrets and admin initialization entirely to environment variables."
+      },
+      "metrics": [
+        { "value": "0.9023", "label": { "zh": "测试集 R² Score", "en": "Test R² Score" } },
+        { "value": "62,385.26", "label": { "zh": "测试集 MAE", "en": "Test MAE" } },
+        { "value": "26+", "label": { "zh": "REST API 接口", "en": "REST APIs" } }
+      ],
+      "highlights": [
+        {
+          "zh": "机器学习工程管道：基于 CarDekho 数据集，使用 ColumnTransformer（StandardScaler + OneHotEncoder）与 XGBRegressor（300 棵树，max_depth=6）完成训练与实时推理。",
+          "en": "End-to-end ML pipeline on CarDekho data combining StandardScaler + OneHotEncoder in a ColumnTransformer with XGBRegressor (300 trees, max_depth=6)."
+        },
+        {
+          "zh": "完整估价与交易闭环：支持 11 项参数估价、价格区间与市场均值对比、估价历史、车源发布/筛选/详情、收藏关注、站内聊天与预约看车。",
+          "en": "Complete pricing-to-trading flow: 11-feature valuation with range & brand/model averages, valuation history, listing CRUD, filtering, favorites, chat, and appointments."
+        },
+        {
+          "zh": "数据与安全收口：SQLite 开启 WAL 模式与外键约束（8 张核心表）；SECRET_KEY / JWT_SECRET / 管理员初始化均通过环境变量控制。",
+          "en": "SQLite WAL mode with foreign keys across 8 core tables; SECRET_KEY, JWT_SECRET, and admin seeding driven by environment variables."
+        }
+      ],
+      "techStack": ["Python", "Flask", "Flask-CORS", "XGBoost", "Scikit-learn", "Pandas", "NumPy", "Joblib", "SQLite WAL", "Jinja2"],
+      "repoUrl": "https://github.com/zhilinl533-hue/used-car-valuation-platform",
+      "repoVisibility": "private",
+      "verificationNote": {
+        "zh": "scikit-learn 1.2.2 + xgboost 2.1.4 重训通过（R²=0.9023 / MAE=62,385.26），实测 POST /api/valuation/predict 返回 200",
+        "en": "Retrained with scikit-learn 1.2.2 + xgboost 2.1.4 (R²=0.9023 / MAE=62,385.26); POST /api/valuation/predict verified HTTP 200"
+      },
+      "gallery": [
+        { "src": "assets/zhicheyimai/01-homepage.png", "caption": { "zh": "平台首页", "en": "Homepage" }, "type": "screenshot" },
+        { "src": "assets/zhicheyimai/08-valuation-form.png", "caption": { "zh": "AI 智能估价表单（11 项车辆特征）", "en": "11-feature AI Valuation Form" }, "type": "screenshot" },
+        { "src": "assets/zhicheyimai/09-valuation-result.png", "caption": { "zh": "XGBoost 实时估价结果与区间", "en": "Real-time XGBoost Valuation Result" }, "type": "screenshot" },
+        { "src": "assets/zhicheyimai/10-vehicle-list.png", "caption": { "zh": "二手车源列表与多条件筛选", "en": "Vehicle Listings & Filters" }, "type": "screenshot" },
+        { "src": "assets/zhicheyimai/13-chat-page.png", "caption": { "zh": "买卖双方站内聊天", "en": "Buyer–Seller In-App Chat" }, "type": "screenshot" },
+        { "src": "assets/zhicheyimai/14-admin-dashboard.png", "caption": { "zh": "管理后台与审核面板", "en": "Admin Dashboard & Review" }, "type": "screenshot" }
+      ]
+    },
+    {
+      "id": "cultural-heritage-platform",
+      "index": "03",
+      "title": {
+        "zh": "数字文化遗产保护与展示系统",
+        "en": "Digital Cultural Heritage Platform"
+      },
+      "subtitle": {
+        "zh": "Vue 3 前端交互原型 · ECharts 可视化 · UML 四层架构",
+        "en": "Vue 3 UI Prototype · ECharts · UML Layered Architecture"
+      },
+      "category": {
+        "zh": "Vue 3 前端 / 架构设计",
+        "en": "Vue 3 Frontend / Modeling"
+      },
+      "visualType": "gallery",
+      "coverImage": "assets/cultural-heritage/01-home.png",
+      "coverAlt": {
+        "zh": "数字文化遗产保护与展示系统首页截图",
+        "en": "Digital Cultural Heritage Platform homepage screenshot"
+      },
+      "summary": {
+        "zh": "定位清晰的 Vue 3 + Element Plus + ECharts 前端交互原型，配套完整 UML 用例图、构件图、部署图与 Python 四层架构命令行模拟脚本；无后端接口时前端自动降级为内置示例数据展示。",
+        "en": "A Vue 3 + Element Plus + ECharts interactive frontend prototype paired with UML use-case, component, and deployment diagrams plus a Python 4-layer CLI simulation. Falls back gracefully to built-in sample data when no API server is attached."
+      },
+      "background": {
+        "zh": "作为软件工程建模与前端展示项目，坚持如实定位：聚焦现代前端页面架构、数据可视化与 UML 分层设计，不虚构未联调的线上 HTTP 后端服务。",
+        "en": "Honest scope as a software engineering & frontend prototype: highlights modern Vue 3 UI architecture, data visualization, and UML-to-code layered design without claiming an unintegrated HTTP backend."
+      },
+      "metrics": [
+        { "value": "13", "label": { "zh": "Vue 3 业务视图", "en": "Vue 3 Views" } },
+        { "value": "3", "label": { "zh": "UML 架构图", "en": "UML Diagrams" } },
+        { "value": "12", "label": { "zh": "CLI 模拟流程步", "en": "CLI Flow Steps" } }
+      ],
+      "highlights": [
+        {
+          "zh": "Vue 3 + Vite 模块化前端：含首页、登录/注册、文化遗产名录/详情/录入、在线展览、个人中心、数字资源管理、后台仪表盘/用户/统计共 13 个视图。",
+          "en": "Modular Vue 3 + Vite frontend covering 13 views: home, auth, heritage catalog/detail/create, exhibitions, user center, resource management, and admin analytics."
+        },
+        {
+          "zh": "诚实的原型降级机制：无后端监听 /api 时自动回退为内置静态示例数据，保证界面与交互可独立构建与演示。",
+          "en": "Graceful static fallback when no /api backend is listening, allowing standalone build and interactive preview."
+        },
+        {
+          "zh": "UML 正向架构对照：配套用例图、构件图与部署图，以及按 Entity / Repository / Service / Controller 组织的 Python 命令行 12 步模拟演示。",
+          "en": "UML use-case, component, and deployment diagrams paired with a 12-step Python CLI simulation organized into Entity, Repository, Service, and Controller layers."
+        }
+      ],
+      "techStack": ["Vue 3.4", "Vue Router 4", "Pinia 2", "Element Plus", "ECharts 5", "Axios", "Vite 5", "UML", "Python 3"],
+      "repoUrl": "https://github.com/zhilinl533-hue/cultural-heritage-platform",
+      "repoVisibility": "private",
+      "verificationNote": {
+        "zh": "Vite 5.4.21 生产构建通过（1678 modules，11.24s）；Python 四层模拟脚本 12 步流程退出码 0",
+        "en": "Vite 5.4.21 production build passed (1678 modules, 11.24s); 12-step Python CLI simulation exited 0"
+      },
+      "gallery": [
+        { "src": "assets/cultural-heritage/01-home.png", "caption": { "zh": "前端原型首页", "en": "Prototype Homepage" }, "type": "screenshot" },
+        { "src": "assets/cultural-heritage/04-heritage-list.png", "caption": { "zh": "文化遗产名录与筛选", "en": "Heritage Catalog & Filtering" }, "type": "screenshot" },
+        { "src": "assets/cultural-heritage/05-exhibitions.png", "caption": { "zh": "在线展览浏览", "en": "Online Exhibitions" }, "type": "screenshot" },
+        { "src": "assets/cultural-heritage/09-admin-dashboard.png", "caption": { "zh": "管理后台仪表盘", "en": "Admin Dashboard" }, "type": "screenshot" },
+        { "src": "assets/cultural-heritage/11-admin-stats.png", "caption": { "zh": "ECharts 数据统计", "en": "ECharts Statistics" }, "type": "screenshot" },
+        { "src": "assets/cultural-heritage/use-case-diagram.png", "caption": { "zh": "UML 用例图", "en": "UML Use-Case Diagram" }, "type": "diagram" },
+        { "src": "assets/cultural-heritage/component-diagram.png", "caption": { "zh": "UML 构件图", "en": "UML Component Diagram" }, "type": "diagram" },
+        { "src": "assets/cultural-heritage/deployment-diagram.png", "caption": { "zh": "UML 部署图", "en": "UML Deployment Diagram" }, "type": "diagram" }
+      ]
+    }
+  ],
+  "archiveProjects": [
+    {
+      "id": "cpp-library-management",
+      "title": {
+        "zh": "C++20 控制台图书管理系统",
+        "en": "C++20 Console Library Management"
+      },
+      "tag": {
+        "zh": "归档项目 · C++ / CMake",
+        "en": "Archive · C++ / CMake"
+      },
+      "summary": {
+        "zh": "使用 std::shared_ptr 智能指针管理图书生命周期，支持 4 维度 Lambda 排序（书名/作者/年份/ISBN）、年份输入校验，以及修复后的含空格书名完整行输入搜索与删除。",
+        "en": "Lightweight console library manager using std::shared_ptr, 4-way lambda sorting (title/author/year/ISBN), year input validation, and fixed getline support for spaced book titles."
+      },
+      "techStack": ["C++20", "CMake 3.16+", "STL", "Smart Pointers"],
+      "repoUrl": "https://github.com/zhilinl533-hue/cpp-library-management",
+      "repoVisibility": "private",
+      "verificationNote": {
+        "zh": "MinGW GCC 6.3.0 以 -std=c++14 -Wall -Wextra 零警告编译，实测搜索/删除 \"The Great Gatsby\" 通过",
+        "en": "Zero-warning compile via MinGW GCC 6.3.0 (-std=c++14 -Wall -Wextra); spaced-title search & removal verified"
+      }
+    },
+    {
+      "id": "cs188-search-lab",
+      "title": {
+        "zh": "UC Berkeley CS188 搜索算法课程实验",
+        "en": "UC Berkeley CS188 Search Algorithms Lab"
+      },
+      "tag": {
+        "zh": "算法课程 · UC Berkeley",
+        "en": "Algorithms Lab · UC Berkeley"
+      },
+      "summary": {
+        "zh": "在 Pacman 状态空间搜索框架中练习实现 DFS、BFS、UCS 与 A* 图搜索及启发式问题建模；遵循课程许可协议，不公开托管解答代码。",
+        "en": "Practiced DFS, BFS, UCS, and A* graph search with heuristic state-space modeling in the Pacman AI framework. Solutions are intentionally not published per course license terms."
+      },
+      "techStack": ["Python", "DFS / BFS", "UCS", "A* Search"],
+      "repoUrl": null,
+      "repoVisibility": "coursework"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "java-backend",
+      "index": "01",
+      "title": { "zh": "Java 后端工程", "en": "Java Backend" },
+      "skills": ["Java", "Spring Boot", "MyBatis", "tk.mybatis", "PageHelper", "MySQL 8.0", "RBAC", "BCrypt", "JUnit / Mockito", "Alipay SDK", "ZXing"]
+    },
+    {
+      "id": "python-ml",
+      "index": "02",
+      "title": { "zh": "Python 与机器学习", "en": "Python & ML" },
+      "skills": ["Python 3", "Flask", "Flask-CORS", "XGBoost", "Scikit-learn", "Pandas", "NumPy", "Joblib", "SQLite WAL", "DeepSeek API"]
+    },
+    {
+      "id": "vue-frontend",
+      "index": "03",
+      "title": { "zh": "Vue 3 前端与可视化", "en": "Vue 3 & Visualization" },
+      "skills": ["HTML5 / CSS3", "JavaScript (ES6+)", "Vue 3", "Vue Router", "Pinia", "Element Plus", "ECharts", "Axios", "Vite", "LayUI"]
+    },
+    {
+      "id": "cpp-tools",
+      "index": "04",
+      "title": { "zh": "C++ 与工程工具", "en": "C++ & Tooling" },
+      "skills": ["C++20 / STL", "CMake", "Maven", "Git / GitHub", "REST API", "UML Modeling", "Env Config (.env)", "Responsive & Print CSS"]
+    }
+  ]
+}
